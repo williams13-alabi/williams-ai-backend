@@ -64,7 +64,7 @@ const server = http.createServer(async (req, res) => {
           "Authorization": `Bearer ${API_KEY}`
         },
         body: JSON.stringify({
-          model: "gpt-6.3-astra",
+          model:  "gpt-6",
           instructions:
             "You are WILLIAMS AI, a helpful, intelligent and friendly AI assistant. Give clear, accurate and useful answers.",
           input: data.message
