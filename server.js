@@ -3,7 +3,7 @@ const http = require("http");
 const PORT = process.env.PORT || 3000;
 const API_KEY = process.env.OPENAI_API_KEY;
 
-const WEBSITE = "https://dark-cub-i7uda.ship.place";
+const WEBSITE = "https://surf-fine-pyqsr.ship.place";
 
 const server = http.createServer(async (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", WEBSITE);
